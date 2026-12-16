@@ -47,7 +47,7 @@ What clients care about most is the pattern itself — English or French herring
 
 Direction is one click: 0°, 45°, 90° or a custom angle. Code recomputes the pattern in the room's perspective; the model only makes it realistic. We haven't seen this in other floor visualizers.
 
-![Rotation](docs/rotation.jpg)
+![Rotation](docs/rotation_2x2.jpg)
 
 ## Interface
 
