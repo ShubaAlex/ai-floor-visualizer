@@ -4,7 +4,7 @@
 
 The service shows how a chosen floor covering will look in the client's own home. The client sends a photo of the room, the manager picks a product from the catalogue, and the service lays exactly that floor on the photo: the right pattern (straight plank, English or French herringbone, modular parquet), board size, bevel and direction.
 
-> **This is a project description.** The code is private. All images were made on stock room photos; no client photos are used.
+> **This is a project description.** The code is private; the live service is on [ai-floor.ru](https://ai-floor.ru) on any product page (password-protected for now, access on request). All images were made on stock room photos; no client photos are used.
 
 ![Before and after](docs/before_after_1.jpg)
 
@@ -90,7 +90,7 @@ The weak point is the floor mask: it decides whether the cheap path works. Inste
 
 ## Status
 
-Currently an internal tool: managers use it when talking to a client in person. Next step: a try-on button on every product page of the website so clients can try floors themselves.
+Managers use the service when talking to clients. The try-on is also built into every product page of the new website [ai-floor.ru](https://ai-floor.ru): clients upload a room photo and try the floor themselves. The site is almost ready for launch and is password-protected for now; login details are available on request.
 
 ## Stack
 
